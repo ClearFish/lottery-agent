@@ -1,0 +1,190 @@
+{
+  "common": {
+    "Lotetry": "彩票",
+    "place_enter":"请输入",
+    "place_select":"请选择",
+    "reset":"重置",
+    "search":"查询",
+    "to":"至",
+    "start_date":"开始日期",
+    "end_date":"结束日期",
+    "confirm":"确定",
+    "cancel":"取消",
+    "logout_confirm":"确定注销并退出系统吗？",
+    "logout_title":"提示",
+    "delete_confirm":"确定删除吗？",
+    "delete_success":"删除成功",
+    "detail":"详情",
+    "edit":"编辑",
+    "delete":"删除",
+    "add":"新增",
+    "avatarUpload":"头像上传",
+    "dateNow":"当前日期",
+    "date":"日期"
+  },
+  "agent":{
+    "id":"id",
+    "addSuccess":"添加成功",
+    "editSuccess":"编辑成功",
+    "user": {
+      "id": "ID",
+      "username": "用户名",
+      "email": "邮箱",
+      "phone": "手机号",
+      "status": "状态",
+      "normal": "正常",
+      "disabled": "禁用",
+      "createdTime": "创建时间",
+      "name": "姓名",
+      "areaCode": "区号",
+      "action": "操作"
+    },
+    "balance": {
+      "id": "ID",
+      "currency": "货币",
+      "createdTime": "创建时间",
+      "updatedTime": "更新时间",
+      "action": "操作"
+    },
+    "dialog": {
+      "username": "用户名",
+      "password": "密码",
+      "areaCode": "区号",
+      "phone": "手机号",
+      "email": "邮箱",
+      "firstName": "姓",
+      "lastName": "名",
+      "avatar": "头像",
+      "status": "状态",
+      "submit": "提交",
+      "close": "关闭"
+    },
+    "balanceDialog": {
+      "agentId": "代理ID",
+      "currency": "货币"
+    },
+    "actionlog": {
+      "title": "代理操作日志列表"
+    },
+    "menu": {
+      "title": "菜单权限"
+    },
+    "applay": {
+      "title": "申请"
+    }
+  },
+  "currency": {
+    "addSuccess": "添加成功",
+    "editSuccess": "编辑成功",
+    "config": {
+      "frontend": "前端",
+      "show": "显示",
+      "hide": "隐藏",
+      "status": "状态",
+      "disabled": "禁用",
+      "enable": "启用",
+      "id": "ID",
+      "name": "名称",
+      "code": "编码",
+      "symbol": "符号",
+      "displayPrecision": "前端显示",
+      "action": "操作"
+    },
+    "dialog": {
+      "name": "货币名称",
+      "code": "货币编码",
+      "symbol": "货币符号",
+      "icon": "货币图标",
+      "minDeposit": "最小充值",
+      "minWithdraw": "最小提现",
+      "submit": "提交",
+      "close": "关闭"
+    },
+    "userBalance": {
+      "title": "用户余额列表"
+    }
+  },
+  "systemManage": {
+    "addSuccess": "添加成功",
+    "editSuccess": "编辑成功",
+    "user": {
+      "id": "ID",
+      "username": "用户名",
+      "nickName": "昵称",
+      "email": "邮箱",
+      "status": "状态",
+      "normal": "正常",
+      "disabled": "禁用",
+      "createTime": "创建时间",
+      "lastLogin": "最后登录",
+      "lastLoginIp": "最后登录IP",
+      "createdAt": "创建于",
+      "action": "操作"
+    },
+    "dialog": {
+      "name": "名称",
+      "nickName": "昵称",
+      "email": "邮箱",
+      "avatar": "头像",
+      "status": "状态",
+      "submit": "提交",
+      "close": "关闭"
+    }
+  },
+  "game": {
+    "addSuccess": "添加成功",
+    "editSuccess": "编辑成功",
+    "title": {
+      "bettingListBackup": "游戏投注列表备份",
+      "imFollow": "游戏跟投列表",
+      "commissionList": "游戏佣金列表",
+      "statisticalReports": "游戏统计报表"
+    },
+    "common": {
+      "empty": "--",
+      "createdAt": "创建时间",
+      "updatedAt": "更新时间"
+    },
+    "lotteryResult": {
+      "searchGameCode": "游戏Code",
+      "searchIssueNo": "期号",
+      "issueNo": "期号",
+      "gameIdentifier": "游戏标识",
+      "result": "开奖结果",
+      "drawCloseTime": "开奖封盘时间",
+      "status": "状态"
+    },
+    "lotteryResultDialog": {
+      "gameCode": "游戏标识",
+      "issueNo": "期号",
+      "nextIssueNo": "下期号",
+      "status": "状态",
+      "startTime": "开始时间",
+      "endTime": "结束时间",
+      "drawTime": "开奖封盘时间",
+      "result": "开奖结果"
+    },
+    "bettingList": {
+      "gameCode": "游戏编码",
+      "pk": "PK"
+    },
+    "gameConfig": {
+      "agent": "所属代理",
+      "status": "状态",
+      "bet": "投注",
+      "autoDraw": "自动开奖",
+      "icon": "图标",
+      "none": "无",
+      "betStatus": "投注状态",
+      "weight": "权重"
+    },
+    "gameConfigDialog": {
+      "gameName": "游戏名称",
+      "gameCode": "游戏编码",
+      "gameIcon": "游戏图标",
+      "gameStatus": "游戏状态",
+      "betStatus": "投注状态",
+      "drawStatus": "开奖状态"
+    }
+  }
+}

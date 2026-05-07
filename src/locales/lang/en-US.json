@@ -1,0 +1,190 @@
+{
+  "common": {
+    "Lotetry": "Lotetry",
+    "place_enter":"Please enter",
+    "place_select":"Please select",
+    "reset":"Reset",
+    "search":"Search",
+    "to":"To",
+    "start_date":"Start Date",
+    "end_date":"End Date",
+    "confirm":"Confirm",
+    "cancel":"Cancel",
+    "logout_confirm":"Are you sure you want to log out and exit the system?",
+    "logout_title":"Logout",
+    "delete_confirm":"Are you sure you want to delete?",
+    "delete_success":"Delete",
+    "detail":"Details",
+    "edit":"Edit",
+    "delete":"Delete",
+    "add":"Add",
+    "avatarUpload":"Avatar Upload",
+    "dateNow":"Current Date",
+    "date":"Date"
+  },
+  "agent":{
+    "id":"id",
+    "addSuccess":"Added successfully",
+    "editSuccess":"Edited successfully",
+    "user": {
+      "id": "ID",
+      "username": "Username",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+      "normal": "Normal",
+      "disabled": "Disabled",
+      "createdTime": "Created Time",
+      "name": "Name",
+      "areaCode": "Area Code",
+      "action": "Action"
+    },
+    "balance": {
+      "id": "ID",
+      "currency": "Currency",
+      "createdTime": "Created Time",
+      "updatedTime": "Updated Time",
+      "action": "Action"
+    },
+    "dialog": {
+      "username": "Username",
+      "password": "Password",
+      "areaCode": "Area Code",
+      "phone": "Phone",
+      "email": "Email",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "avatar": "Avatar",
+      "status": "Status",
+      "submit": "Submit",
+      "close": "Close"
+    },
+    "balanceDialog": {
+      "agentId": "Agent ID",
+      "currency": "Currency"
+    },
+    "actionlog": {
+      "title": "Agent Action Log List"
+    },
+    "menu": {
+      "title": "Menu Permissions"
+    },
+    "applay": {
+      "title": "Apply"
+    }
+  },
+  "currency": {
+    "addSuccess": "Added successfully",
+    "editSuccess": "Edited successfully",
+    "config": {
+      "frontend": "Frontend",
+      "show": "Show",
+      "hide": "Hide",
+      "status": "Status",
+      "disabled": "Disabled",
+      "enable": "Enable",
+      "id": "ID",
+      "name": "Name",
+      "code": "Code",
+      "symbol": "Symbol",
+      "displayPrecision": "Display Precision",
+      "action": "Action"
+    },
+    "dialog": {
+      "name": "Currency Name",
+      "code": "Currency Code",
+      "symbol": "Currency Symbol",
+      "icon": "Currency Icon",
+      "minDeposit": "Minimum Deposit",
+      "minWithdraw": "Minimum Withdraw",
+      "submit": "Submit",
+      "close": "Close"
+    },
+    "userBalance": {
+      "title": "User Balance List"
+    }
+  },
+  "systemManage": {
+    "addSuccess": "Added successfully",
+    "editSuccess": "Edited successfully",
+    "user": {
+      "id": "ID",
+      "username": "Username",
+      "nickName": "Nick Name",
+      "email": "Email",
+      "status": "Status",
+      "normal": "Normal",
+      "disabled": "Disabled",
+      "createTime": "Create Time",
+      "lastLogin": "Last Login",
+      "lastLoginIp": "Last Login IP",
+      "createdAt": "Created At",
+      "action": "Action"
+    },
+    "dialog": {
+      "name": "Name",
+      "nickName": "Nick Name",
+      "email": "Email",
+      "avatar": "Avatar",
+      "status": "Status",
+      "submit": "Submit",
+      "close": "Close"
+    }
+  },
+  "game": {
+    "addSuccess": "Added successfully",
+    "editSuccess": "Edited successfully",
+    "title": {
+      "bettingListBackup": "Game Betting List Backup",
+      "imFollow": "Game Follow List",
+      "commissionList": "Game Commission List",
+      "statisticalReports": "Game Statistical Reports"
+    },
+    "common": {
+      "empty": "--",
+      "createdAt": "Created Time",
+      "updatedAt": "Updated Time"
+    },
+    "lotteryResult": {
+      "searchGameCode": "Game Code",
+      "searchIssueNo": "Issue No",
+      "issueNo": "Issue No",
+      "gameIdentifier": "Game Identifier",
+      "result": "Result",
+      "drawCloseTime": "Draw Close Time",
+      "status": "Status"
+    },
+    "lotteryResultDialog": {
+      "gameCode": "Game Identifier",
+      "issueNo": "Issue No",
+      "nextIssueNo": "Next Issue No",
+      "status": "Status",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "drawTime": "Draw Time",
+      "result": "Result"
+    },
+    "bettingList": {
+      "gameCode": "Game Code",
+      "pk": "PK"
+    },
+    "gameConfig": {
+      "agent": "Agent",
+      "status": "Status",
+      "bet": "Bet",
+      "autoDraw": "Auto Draw",
+      "icon": "Icon",
+      "none": "None",
+      "betStatus": "Bet Status",
+      "weight": "Weight"
+    },
+    "gameConfigDialog": {
+      "gameName": "Game Name",
+      "gameCode": "Game Code",
+      "gameIcon": "Game Icon",
+      "gameStatus": "Game Status",
+      "betStatus": "Bet Status",
+      "drawStatus": "Draw Status"
+    }
+  }
+}
